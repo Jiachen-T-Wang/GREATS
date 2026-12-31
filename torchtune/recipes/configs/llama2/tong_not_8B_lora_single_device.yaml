@@ -3,7 +3,7 @@
 #
 # This config assumes that you've run the following command before launching
 # this run:
-#   tune download meta-llama/Meta-Llama-3-8B --output-dir /scratch/gpfs/$USER/.cache/huggingface/hub/Meta-Llama-3-8B --hf-token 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
+#   tune download meta-llama/Meta-Llama-3-8B --output-dir /scratch/gpfs/$USER/.cache/huggingface/hub/Meta-Llama-3-8B --hf-token <HF_TOKEN>
 #
 # To launch on a single device, run the following command from root:
 #   tune run lora_finetune_single_device --config llama3/8B_lora_single_device
